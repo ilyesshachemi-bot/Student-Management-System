@@ -7,3 +7,5 @@ Feature 1: Search students by ID.
 
 Feature status: Completed.
 
+Documentation updated by the development team.
+
